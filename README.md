@@ -49,10 +49,14 @@ Key engineering areas:
 - GPS location tracking and background services
 - Network recovery and data synchronization
 - Offline data persistence
-- Interactive maps and location history
+- Interactive maps and last-known location visualization
 - Automated testing and continuous integration
 
 **Tech stack:** Kotlin, Jetpack Compose, Ktor, PostgreSQL, Room, MapLibre, Docker, GitHub Actions.
+
+**Status:** Development prototype; complete v2 integration and production-readiness work remain in progress.
+
+[Read the engineering case study →](docs/tracker-caretrack-case-study.md)
 
 ## Current Focus
 
