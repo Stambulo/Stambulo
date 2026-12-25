@@ -97,6 +97,17 @@ Reusable UI components and a design-token module separate presentation concerns 
 
 **Trade-off:** a last-known location can remain useful when a device disconnects, but the observer must clearly communicate that it may no longer reflect the device's current position.
 
+## CareTrack UI — Compose previews
+
+The original Android Studio Compose preview capture below shows the observer's device-list interface rendered with synthetic fixture data. It demonstrates six UI states:
+
+- Top row: light theme, dark theme and loading.
+- Bottom row: empty list, loading error and backend unavailable while displaying previously loaded fixture data.
+
+![CareTrack Compose previews: six synthetic device-list UI states](assets/caretrack-devices-ui-previews.webp)
+
+*Source: Android Studio Compose Preview, captured from the project UI with fictional device entries. The interface currently uses Russian labels. These are UI previews, not a live-server demonstration or end-to-end test result. Tracking-mode labels and intervals shown here belong to the earlier CareTrack API contract and do not establish behavior of the current Tracker v2 client.*
+
 ## Illustrative test scenario
 
 The following is a conceptual example, not a screenshot, production record or measured performance result. All device labels and states are fictional.
@@ -151,6 +162,6 @@ The project also includes a containerized backend deployment workflow. Productio
 
 ## Project availability
 
-This public case study documents the engineering approach without publishing private source code, infrastructure configuration, real location records or device identifiers. The source repositories remain private during controlled development. Screenshots and demonstration recordings will be added after an isolated, synthetic-data setup is available.
+This public case study documents the engineering approach without publishing private source code, infrastructure configuration, real location records or device identifiers. The source repositories remain private during controlled development. The Compose previews above use synthetic fixtures. Runtime screenshots and demonstration recordings will be added after an isolated, synthetic-data setup is available.
 
 **Author:** Anatolie Stambulo · [GitHub profile](https://github.com/Stambulo)
