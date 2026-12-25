@@ -1,16 +1,71 @@
-## Hi there 👋
 
-<!--
-**Stambulo/Stambulo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anatolie Stambulo
 
-Here are some ideas to get you started:
+**Android Developer | Android Automotive | Electronics & Engineering**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an Android developer with nearly three years of commercial experience in Kotlin, Jetpack Compose, and Android Automotive OS, backed by nearly 13 years of experience in automotive test equipment engineering.
+
+My background combines software development, electronics, industrial automation, diagnostics, and automated testing.
+
+## Technical Skills
+
+### Android Development
+
+- Kotlin, Java, Android SDK
+- Jetpack Compose, Android Views
+- Coroutines, Flow, StateFlow
+- ViewModel, MVVM, Dependency Injection
+- Hilt, Dagger, Retrofit, Room
+- Unit Testing, UI Testing, MockK, Turbine
+
+### Android Automotive
+
+- Android Automotive OS (AAOS)
+- CarPropertyManager and Vehicle Properties
+- Automotive HMI development
+- Testing with automotive emulators and test benches
+
+### Backend & DevOps
+
+- Kotlin, Ktor, REST APIs
+- PostgreSQL, Docker
+- Linux, GitHub Actions, CI/CD
+
+### Electronics & Industrial Engineering
+
+- Automotive test equipment
+- Sensors and measurement systems
+- Microcontrollers and Arduino
+- Equipment diagnostics and troubleshooting
+
+## Personal Projects
+
+### Tracker & CareTrack
+
+A personal GPS tracking ecosystem consisting of two Android applications and a Kotlin-based backend.
+
+Key engineering areas:
+
+- GPS location tracking and background services
+- Network recovery and data synchronization
+- Offline data persistence
+- Interactive maps and location history
+- Automated testing and continuous integration
+
+**Tech stack:** Kotlin, Jetpack Compose, Ktor, PostgreSQL, Room, MapLibre, Docker, GitHub Actions.
+
+## Current Focus
+
+- Advanced Android development and software architecture
+- Android Automotive OS
+- Automated testing and software quality
+- AI Engineering, LLMs, and AI Evaluation
+
+## Connect with me
+
+Based in Bălți, Moldova.
+
+Open to professional opportunities and remote collaboration.
+
+[LinkedIn](https://www.linkedin.com/in/anatolii-stambulo/) |
+[Email](mailto:stambulo.anatolii@gmail.com)
